@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CatalogoConsolas/CatalogoConsolas.csproj" Id="bda0177a-b1d4-4362-be60-a120cf5fd5fe" />
+  <Project Path="Dominio/Dominio.csproj" Id="4e6f69f5-46d4-445b-acf9-16e615a229ef" />
+  <Project Path="Neegocio/Neegocio.csproj" Id="fd1d609e-c57a-422f-9bef-a70bdadc1c3f" />
+</Solution>
